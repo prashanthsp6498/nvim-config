@@ -14,5 +14,9 @@ vim.pack.add({
     { src = "https://github.com/rcarriga/nvim-dap-ui" },
     { src = "https://github.com/nvim-neotest/nvim-nio" },
 
-    {src = "https://github.com/stevearc/oil.nvim" },
+    { src = "https://github.com/stevearc/oil.nvim" },
+    { src = "https://github.com/prashanthsp6498/compile.nvim" },
+
+    { src = "https://codeberg.org/andyg/leap.nvim" },
+    { src = "https://github.com/NeogitOrg/neogit.git" }
 })
