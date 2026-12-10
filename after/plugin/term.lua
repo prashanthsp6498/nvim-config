@@ -39,3 +39,13 @@ if vim.fn.argc() == 0 then
     vim.api.nvim_buf_set_name(0, "term")
     vim.cmd("startinsert")
 end
+-- if vim.fn.argc() == 0 then
+--     local buf = vim.api.nvim_create_buf(true, false)
+--     vim.api.nvim_set_current_buf(buf)
+--     local _ = vim.fn.jobstart(vim.o.shell, {
+--         term = true,
+--         on_exit = function(_, code) vim.notify("Exited: " .. code) end,
+--     })
+--     vim.api.nvim_buf_set_name(0, "term")
+--     vim.cmd("startinsert")
+-- end

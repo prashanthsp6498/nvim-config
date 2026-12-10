@@ -1,5 +1,6 @@
 require("plugin.setup")
 require("plugin.load")
+require("ctrl_s_shell")
 
 -- [[ Highlight on yank ]]
 -- See `:help vim.highlight.on_yank()`
@@ -20,3 +21,5 @@ vim.keymap.set("n", "<leader>q", vim.diagnostic.setloclist)
 
 vim.keymap.set({ 'n', 'x', 'o' }, 's', '<Plug>(leap)')
 vim.keymap.set('n', 'S', '<Plug>(leap-from-window)')
+
+vim.keymap.set('n', '<leader>gg', ':Neogit<CR>')
